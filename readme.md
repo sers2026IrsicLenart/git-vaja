@@ -1,0 +1,2 @@
+# GIT vaja
+Lenart Irsic
